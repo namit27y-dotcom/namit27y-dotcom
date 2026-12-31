@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:0077B5&height=200&section=header&text=Namit%20Yadav&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Learner&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:0077B5&height=200&section=header&text=Namit%20Yadav&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Python%20Backend%20%7C%20AI%2FML%20Learner&descAlignY=55&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=750&lines=Computer+Science+Student;Building+Krishi+Saathi+%26+CampusEats;Learning+DSA+and+AI%2FML;Open+to+SDE+Internships" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=850&lines=Full-Stack+Developer;Python+Backend+Developer;Learning+AI%2FML+and+Cloud+Computing;Exploring+3D+Modeling+%26+Video+Editing;Building+Real-World+Projects;Open+to+SDE+Internships" alt="Typing SVG"/>
 
 <br/>
 
@@ -27,13 +27,21 @@
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech Computer Science student** who enjoys turning ideas into working software. I build full-stack web applications, practice **Data Structures & Algorithms in Java**, and am learning **data analysis and AI/ML**.
+I'm a **B.Tech Computer Science student** passionate about software engineering, technology and creative development.
 
-- 💻 Building practical web applications with modern frontend and backend technologies.
-- 🌱 Learning NumPy, Pandas, data visualization, DSA and AI/ML.
+I enjoy transforming ideas into practical applications, developing backend systems, exploring cloud technologies and experimenting with creative tools.
+
+- 💻 Building full-stack web applications using modern technologies.
+- 🐍 Developing Python backend applications using FastAPI and Pydantic.
+- 🐳 Exploring containerization and application deployment using Docker.
+- ☁️ Learning cloud computing and AWS.
+- 📊 Exploring Data Analysis, Machine Learning and AI-powered applications.
+- 🧠 Practicing Data Structures & Algorithms in Java.
+- 🎨 Exploring 3D modeling, animation and visual effects using Blender.
+- 🎬 Learning professional video editing using Adobe Premiere Pro.
 - 🏆 Participated in Smart India Hackathon.
-- 🌐 Contributing to website development and UI improvements as Webmaster in the IEEE Technical Committee.
-- 🎯 Goal: Become a strong software engineer and build useful, scalable products.
+- 🌐 Webmaster, IEEE Technical Committee.
+- 🎯 Goal: Become a skilled software engineer and build impactful technology products.
 - 💼 Open to **Software Development Engineer (SDE) internships**.
 
 ---
@@ -56,25 +64,28 @@ I'm a **B.Tech Computer Science student** who enjoys turning ideas into working 
 
 </div>
 
-- Responsive web design and UI development
-- JavaScript ES6+ and component-based interfaces
-- React, Vite and Tailwind CSS
-- API integration and frontend state management
-- Accessibility and responsive layouts
+- Responsive web design and UI development.
+- JavaScript ES6+ and component-based interfaces.
+- React, Vite and Tailwind CSS.
+- API integration and frontend state management.
+- Accessibility and responsive layouts.
 
 ### ⚙️ Backend Development
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express&theme=dark" alt="Python, FastAPI, Node.js and Express.js"/>
 
 </div>
 
-- Node.js and Express.js
-- REST API development and integration
-- Authentication and authorization fundamentals
-- Server-side application logic
-- Backend integration with databases
+- Python backend development using FastAPI.
+- Pydantic for data validation and serialization.
+- REST API development and integration.
+- Node.js and Express.js.
+- API request and response handling.
+- Authentication and authorization fundamentals.
+- Backend integration with databases.
+- Server-side application development.
 
 ### 🗄️ Databases & Data Management
 
@@ -84,11 +95,11 @@ I'm a **B.Tech Computer Science student** who enjoys turning ideas into working 
 
 </div>
 
-- PostgreSQL – Relational database and SQL
-- MySQL – Relational database management
-- MongoDB – NoSQL database fundamentals
-- Firebase – Backend services
-- Supabase – PostgreSQL-based backend platform
+- PostgreSQL – Relational database and SQL.
+- MySQL – Relational database management.
+- MongoDB – NoSQL database fundamentals.
+- Firebase – Backend services.
+- Supabase – PostgreSQL-based backend platform.
 
 ### 📊 Data Analysis & Visualization
 
@@ -96,15 +107,15 @@ I'm a **B.Tech Computer Science student** who enjoys turning ideas into working 
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
 
 </div>
 
-- Numerical computing and array operations with NumPy
-- Data cleaning, manipulation and analysis with Pandas
-- Data visualization with Matplotlib and Seaborn
-- Exploratory Data Analysis (EDA)
+- Numerical computing and array operations with NumPy.
+- Data cleaning, manipulation and analysis with Pandas.
+- Data visualization with Matplotlib and Seaborn.
+- Exploratory Data Analysis (EDA).
 
 ### 🤖 AI, LLMs & AI Applications
 
@@ -117,24 +128,56 @@ I'm a **B.Tech Computer Science student** who enjoys turning ideas into working 
 
 </div>
 
-- Exploring LLM-powered application development
-- AI API integration and chatbot workflows
-- Learning AI/ML and data-driven application development
+- Exploring LLM-powered application development.
+- AI API integration and chatbot workflows.
+- Learning Machine Learning and AI fundamentals.
+- Building applications with AI-powered features.
+- Exploring data-driven application development.
 
-*Tools and frameworks such as Vercel AI SDK, WhisperX and Inngest can be added as active skills once you have hands-on experience with them.*
-
-### 🔧 Developer Tools, Version Control & Cloud
+### ☁️ DevOps, Cloud & Deployment
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Git, GitHub, VS Code and Vercel"/>
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,vscode,vercel&theme=dark" alt="Docker, AWS, Git, GitHub, VS Code and Vercel"/>
 
 </div>
 
-- Git and GitHub for version control and collaboration
-- VS Code for development and debugging
-- Vercel for web application deployment
-- REST APIs and development workflows
+- Docker – Containerization and application environments.
+- AWS – Cloud computing fundamentals.
+- Git and GitHub – Version control and collaboration.
+- Vercel – Web application deployment.
+- Understanding application deployment workflows.
+
+### 🎨 3D Modeling & Digital Creation
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=blender&theme=dark" alt="Blender"/>
+<img src="https://img.shields.io/badge/3D%20Modeling-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/3D%20Animation-6A5ACD?style=for-the-badge"/>
+
+</div>
+
+- 3D modeling and object creation using Blender.
+- Exploring 3D animation and visual effects.
+- Materials, lighting and rendering.
+- Creating digital 3D environments and objects.
+
+### 🎬 Video Editing & Motion Graphics
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white"/>
+<img src="https://img.shields.io/badge/Video%20Editing-FF4500?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Motion%20Graphics-8A2BE2?style=for-the-badge"/>
+
+</div>
+
+- Video editing using Adobe Premiere Pro.
+- Video storytelling and cinematic editing.
+- Transitions, subtitles and visual effects.
+- Motion graphics and short-form content creation.
+- Creating engaging social media videos and reels.
 
 ---
 
@@ -155,10 +198,10 @@ I'm a **B.Tech Computer Science student** who enjoys turning ideas into working 
 
 An agriculture-focused platform designed to help farmers access useful farming information and resources.
 
-- Farmer and seller workflows
-- Farming lessons and educational resources
-- Gemini AI, weather and Google Maps integrations
-- Multilingual user experience
+- Farmer and seller workflows.
+- Farming lessons and educational resources.
+- Gemini AI, weather and Google Maps integrations.
+- Multilingual user experience.
 
 **Tech Stack:** React, TypeScript, Node.js, Express.js, MySQL and external APIs.
 
@@ -170,10 +213,10 @@ An agriculture-focused platform designed to help farmers access useful farming i
 
 A campus canteen platform for managing menus, orders, tokens and kitchen operations.
 
-- User authentication
-- Menu and order management
-- Kitchen workflows
-- Ratings and wallet functionality
+- User authentication.
+- Menu and order management.
+- Kitchen workflows.
+- Ratings and wallet functionality.
 
 **Frontend:** React, TypeScript, Tailwind CSS
 
@@ -189,18 +232,18 @@ A campus canteen platform for managing menus, orders, tokens and kitchen operati
 
 A responsive currency converter with live exchange rates and reliable API request handling.
 
-- Currency swapping and interactive UI
-- Debounced conversion
-- Request cancellation with AbortController
-- Error handling and fallback API support
+- Currency swapping and interactive UI.
+- Debounced conversion.
+- Request cancellation with AbortController.
+- Error handling and fallback API support.
 
-**Tech Stack:** HTML, CSS, JavaScript, REST APIs
+**Tech Stack:** HTML, CSS, JavaScript, REST APIs.
 
 🌐 [Live Demo](https://currency-converter-ebon-eight.vercel.app/)
 
 ---
 
-**More projects:** 🐍 Python Snake Game · 🕐 Python Analog Clock · 📄 ATS Resume Builder · 🛒 Amazon UI Clone
+**More Projects:** 🐍 Python Snake Game · 🕐 Python Analog Clock · 📄 ATS Resume Builder · 🛒 Amazon UI Clone
 
 ---
 
@@ -208,13 +251,20 @@ A responsive currency converter with live exchange rates and reliable API reques
 
 <div align="center">
 
-| 🧠 DSA | ☕ Java | 📊 Data Analysis | 🤖 AI/ML | 🚀 AI Applications |
+| 🧠 DSA | 🐍 Backend | ☁️ Cloud | 🤖 AI/ML | 🎨 Creative |
 |:---:|:---:|:---:|:---:|:---:|
-| Learning | Practicing | Learning | Exploring | Building |
+| Practicing | Building | Exploring | Learning | Creating |
 
 </div>
 
-**Currently focusing on:** solving DSA problems, strengthening Java fundamentals, working with NumPy and Pandas, and building full-stack applications.
+**Currently focusing on:**
+
+- Strengthening DSA and Java fundamentals.
+- Building Python backend applications using FastAPI.
+- Understanding Docker and AWS deployment.
+- Exploring Machine Learning and AI-powered applications.
+- Improving 3D modeling and animation skills.
+- Developing professional video editing skills.
 
 ---
 
@@ -222,7 +272,7 @@ A responsive currency converter with live exchange rates and reliable API reques
 
 - 🏆 **Smart India Hackathon:** Collaborated with a team on a technology-based solution for a real-world problem statement.
 - 🌐 **Webmaster, IEEE Technical Committee:** Contributing to website development, responsive UI improvements and technical implementation.
-- 🏫 **Technical Committee Member, NSS & Tapas:** Participating in technical activities and digital initiatives for college teams.
+- 🏫 **Technical Committee Member, NSS :** Participating in technical activities and digital initiatives for college teams.
 
 ---
 
@@ -255,8 +305,12 @@ A responsive currency converter with live exchange rates and reliable API reques
 
 <div align="center">
 
-<a href="https://github.com/namit27y-dotcom"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/namit-yadav-b3516b392/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/namit27y-dotcom">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/namit-yadav-b3516b392/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 <br/><br/>
 
@@ -264,6 +318,6 @@ A responsive currency converter with live exchange rates and reliable API reques
 
 ### ⭐ Thanks for visiting — let's build something great together!
 
-**🚀 Code. Learn. Build. Repeat.**
+**🚀 Code. Learn. Build. Create. Repeat.**
 
 </div>
